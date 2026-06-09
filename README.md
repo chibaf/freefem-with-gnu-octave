@@ -175,8 +175,10 @@ ff&lt;&lt;Omega[i][0].x &lt;&lt; " " &lt;&lt; Omega[i][0].y &lt;&lt;" " &lt;&lt;
  } 
 } 
 </pre>
-<p><img src="./ss.png" align=Top alt="The solution by octave" width="300" height="300"><br>The solution by octave</p>
-<p><img src="./s1.png" align=Top alt="The solution by octave" width="300" height="300"><br>The solution by octave: medit</p>
+<img width="616" height="616" alt="image" src="https://github.com/user-attachments/assets/6367d3c8-b071-46c6-968b-18b2cce689a3" />
+
+<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/d80e3efa-e5b7-48f3-a158-f8b57b5cdb5a" />
+
 
 <h2>gnuplot operation: displaying the solution</h2>
 <pre>
