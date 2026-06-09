@@ -18,8 +18,10 @@
 <ul>
 <p>(-Delta + 1)u=f in Omega, Delta=d^2/dx^2+d^2/dy^2</p>
 <p>u=g on the boundary of Omega</p>
-<p><img src="./Omega.png" align=Top alt="the domain Omega" width="300" height="300"><br>The Domain Omega</p>
-<p><img src="./f.png" align=Top alt="The homogeneous data f in Omega" width="300" height="300"><br>The homogeneous data f in Omega</p>
+<img width="616" height="616" alt="image" src="https://github.com/user-attachments/assets/c092228d-cf0f-4763-a9e0-856a1822187c" />
+
+<img width="616" height="616" alt="image" src="https://github.com/user-attachments/assets/8dcd7d66-35b8-45ea-87fb-dc117e5a5d67" />
+
 </ul>
 
 <h2>Generating mesh and matrices by Frefem++</h2>
