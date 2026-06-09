@@ -191,7 +191,8 @@ gnuplot&gt; set output "u.png"
 gnuplot&gt; replot
 smooth palette in png: available 157 color positions; using 157 of them
 </pre>
-<p><img src="./u.png" align=Top alt="The solution by octave: gnuplot" width="640" height="480"><br>The solution by octave: gnuplot</p>
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/49e395dc-56fc-4485-a3b2-4c8a8a51ab57" />
+
 
 
 <br>
